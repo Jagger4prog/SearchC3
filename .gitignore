@@ -1,0 +1,24 @@
+# Build artifacts
+/build/
+/out/
+
+# Executables
+*.exe
+*.obj
+*.ilk
+*.pdb
+*.tlog
+
+# Logs
+*.log
+*.txt
+/diag_log.txt
+/initial_log.txt
+/sanity_check.log
+/main_debug.log
+/output*.txt
+/webserver_debug.log
+
+# Dependency files
+vcpkg/
+/lib/
